@@ -1,20 +1,3 @@
-# Overview
-This repository contains information about UCCNC from a begineer researching while installing a AXBB-E on a gantry router.
-
-- [Overview](#overview)
-- [CNC \& Components](#cnc--components)
-  - [CNC](#cnc)
-  - [Pendant](#pendant)
-  - [Spindle + VFD](#spindle--vfd)
-  - [Touch Probe](#touch-probe)
-  - [VFD Settings](#vfd-settings)
-  - [AXBB-E Schematics](#axbb-e-schematics)
-- [UCCNC](#uccnc)
-  - [Program](#program)
-  - [Screensets](#screensets)
-  - [Plugins](#plugins)
----
-
 # CNC & Components
 ## CNC
 
