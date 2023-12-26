@@ -1,5 +1,3 @@
-# UCCNC
-
 ## Program
 - Future Versions (currently 1.2116)
 https://www.forum.cncdrive.com/viewtopic.php?f=2&t=240&start=50
