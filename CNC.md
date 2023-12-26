@@ -13,11 +13,12 @@
 Manual here: [VFD Manual](manuals/HY01D523B-VFD-Manual.pdf)
 
 ## Touch Probe
+Find it here on [Aliexpress](https://www.aliexpress.com/item/1005003466415556.html?spm=a2g0o.order_list.order_list_main.95.155f18022s9teN)
 
 <img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/touchprobe.png" width=200px> \
 
 ## VFD Settings
-Find it here on [Aliexpress](link="https://www.aliexpress.com/item/1005003466415556.html?spm=a2g0o.order_list.order_list_main.95.155f18022s9teN")
+
 - Really good info from Robert Olechowski [here](https://github.com/RobertOlechowski/Huanyang_VFD?tab=readme-ov-file).
 
 My parameters see documentation [here](CNC/VFD%20parameters.txt).
