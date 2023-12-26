@@ -20,7 +20,7 @@ https://www.cnczone.com/forums/uccnc-control-software/
 <img src="https://neonscreenset.weebly.com/uploads/1/3/1/2/131235097/main_orig.jpg" width=400px>
 
 - https://www.youtube.com/watch?v=5Km2x1G6RB4 \
-<img src="[images/turquoise.png](https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/blackedition.png)" width=400px>
+<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/blackedition.png" width=400px>
 
 - https://www.youtube.com/watch?v=-hrxSyROcWk
 <img src="[images/turquoise.png](https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/turquoise.png)" width=400px>
