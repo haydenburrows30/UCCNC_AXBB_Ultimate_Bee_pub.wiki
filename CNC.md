@@ -1,4 +1,4 @@
-<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/cnc.png" width=200px>
+<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/cnc.png" width=600px>
 
 [Bulkman Ultimate Bee Mechanical Kit](https://www.aliexpress.com/item/1005003778767537.html?spm=a2g0o.order_list.order_list_main.111.155f18022s9teN)
 - 1000x1000mm
