@@ -25,6 +25,7 @@ https://www.cnczone.com/forums/uccnc-control-software/
 - https://www.youtube.com/watch?v=-hrxSyROcWk
 <img src="[images/turquoise.png](https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/turquoise.png)" width=400px>
 
+![image](https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/turquoise.png)
 ## Plugins
 - [HuanYang VFD version 12](http://www.cnczone.com/forums/attachment.php?attachmentid=363852&d=1496484048)
 - [WHB04B-6 Pendant Plugin](https://www.forum.cncdrive.com/viewtopic.php?f=14&t=2449)
