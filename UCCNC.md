@@ -23,7 +23,7 @@ https://www.cnczone.com/forums/uccnc-control-software/
 [[/images/blackedition.png|image]]
 
 - https://www.youtube.com/watch?v=-hrxSyROcWk
-<img src="images/turquoise.png" width=400px>
+<img src="/images/turquoise.png" width=400px>
 
 ## Plugins
 - [HuanYang VFD version 12](http://www.cnczone.com/forums/attachment.php?attachmentid=363852&d=1496484048)
