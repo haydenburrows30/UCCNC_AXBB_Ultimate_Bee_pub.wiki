@@ -1,3 +1,5 @@
+<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/cnc.png" width=200px>
+
 [Bulkman Ultimate Bee Mechanical Kit](https://www.aliexpress.com/item/1005003778767537.html?spm=a2g0o.order_list.order_list_main.111.155f18022s9teN)
 - 1000x1000mm
 - 3N.m Closed-Loop stepper motors
@@ -13,9 +15,8 @@
 Manual here: [VFD Manual](manuals/HY01D523B-VFD-Manual.pdf)
 
 ## Touch Probe
-Find it here on [Aliexpress](https://www.aliexpress.com/item/1005003466415556.html?spm=a2g0o.order_list.order_list_main.95.155f18022s9teN)
-
-<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/touchprobe.png" width=200px> \
+Find it here on [Aliexpress](https://www.aliexpress.com/item/1005003466415556.html?spm=a2g0o.order_list.order_list_main.95.155f18022s9teN) \
+<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/touchprobe.png" width=200px>
 
 ## VFD Settings
 
