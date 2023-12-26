@@ -13,7 +13,7 @@
 Manual here: [VFD Manual](manuals/HY01D523B-VFD-Manual.pdf)
 
 ## Touch Probe
-<img link="https://www.aliexpress.com/item/1005003466415556.html?spm=a2g0o.order_list.order_list_main.95.155f18022s9teN" src="images/touchprobe.webp" width=200px>
+<img link="https://www.aliexpress.com/item/1005003466415556.html?spm=a2g0o.order_list.order_list_main.95.155f18022s9teN" src="[images/touchprobe.webp](https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/touchprobe.png)" width=200px>
 
 ## VFD Settings
 
