@@ -15,5 +15,5 @@
 |<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/20230506_204210.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/20230506_210904.jpg" width=400px>|
 |Wiring out back|Longer water cooling 8mm cables|
 |<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/20230513_192003.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/20230513_192010.jpg" width=400px>|
-|Offer up spindle mount|Openbuilds mount|
-|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/building_frame/20230502_201212.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/building_frame/20230502_201257.jpg" width=400px>|
+|Spoilboard added||
+|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/20230520_190231~2.jpg" width=400px>||
