@@ -29,4 +29,13 @@
 |<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/control_box/20231228_121716.jpg" width=400px>|||
 
 
+## 4th Stage - Accessories and Mods
+
+|Spindle Cooling|X-axis strengthing 10mm 100mm bar|X-axis supports 12mm 50mm bar|
+| --- | --- | --- |
+|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/water_cooling/20231228_192021.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/mods/20231202_203447.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/mods/20231209_210512.jpg" width=400px>|
+|X-axis base extra 2040s|||
+|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/mods/extra x axis on bottom.jpg" width=400px>| --- | --- |
+
+
 
