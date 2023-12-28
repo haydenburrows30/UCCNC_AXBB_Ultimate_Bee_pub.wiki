@@ -4,3 +4,5 @@
 | --- | --- |
 
 ![](/CNC/pictures/20231228_192026.jpg)
+
+<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/images/cnc.png" width=400px>
