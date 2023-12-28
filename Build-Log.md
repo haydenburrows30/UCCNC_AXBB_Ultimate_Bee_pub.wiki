@@ -17,3 +17,16 @@
 |<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/20230513_192003.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/20230513_192010.jpg" width=400px>|
 |Spoilboard added||
 |<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/20230520_190231~2.jpg" width=400px>||
+
+## 3rd Stage - Control Box
+
+|Layout 1|Start wiring|Wiring progress|
+| --- | --- | --- |
+|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/control_box/20230424_175608.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/control_box/20230424_200751.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/control_box/20230425_193057.jpg" width=400px>|
+|Wiring progress 2|Wiring 3 exhaust fan and main switch|Wiring 4 90% still have contactors to install|
+|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/control_box/20230513_191945.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/control_box/exhaust_fan_and_main_switch.jpg" width=400px>|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/control_box/20231228_192014.jpg" width=400px>|
+|VFD Wiring|||
+|<img src="https://github.com/haydenburrows30/UCCNC_AXBB_Ultimate_Bee_pub/blob/main/CNC/pictures/control_box/20231228_121716.jpg" width=400px>|||
+
+
+
