@@ -1,4 +1,4 @@
-## Frame
+## 1st Stage - Frame
 
 |Y axis plate installed|Add motors|
 | --- | --- |
